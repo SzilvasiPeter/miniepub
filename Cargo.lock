@@ -302,9 +302,9 @@ checksum = "f9f8bd3e56ce4dfc153cf470fffbfa98c7620958b312ca5c3a4b8d5181fd13c6"
 
 [[package]]
 name = "mdream"
-version = "2.0.3"
+version = "2.2.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9ed471b10d8710e777f3d8864dd7c2711aaa98331e002b6cffb3b14735a01b37"
+checksum = "2b9341e2bf300542c9b15e4e12d9bcb91e474bfee9df0f2836d9bb865c44cea9"
 
 [[package]]
 name = "memchr"
